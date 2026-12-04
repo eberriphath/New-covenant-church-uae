@@ -5,11 +5,10 @@ import "./Navbar.css";
 
 const navLinks = [
   { label: "Home", to: "/" },
-  { label: "About us", to: "/about" },
+  { label: "About Us", to: "/about" },
   { label: "Ministries", to: "/ministries" },
   { label: "Gallery", to: "/gallery" },
-  { label: "Contacts", to: "/contacts" },
-  { label: "Become a member", to: "/become-a-member" },
+  { label: "Contact", to: "/contacts" },
 ];
 
 function Navbar() {
@@ -21,25 +20,26 @@ function Navbar() {
 
   return (
     <header className="site-header">
-      <div className="brand-row">
+      <div className="navbar-container">
+
         <Link to="/" className="church-brand" onClick={closeMenu}>
           <img
             className="church-logo"
             src="/images/logo.png"
-            alt="Church logo"
+            alt="New Covenant Church UAE logo"
             onError={(event) => {
               event.currentTarget.style.display = "none";
             }}
           />
 
           <div className="church-brand-text">
-            <h1>NEW COVENANT CHURCH U.A.E</h1>
+            <h1>NEW COVENANT CHURCH UAE</h1>
             <p>Making Disciples of All Nations</p>
           </div>
         </Link>
 
         <button
-          className="menu-toggle"
+          className={`menu-toggle ${menuOpen ? "menu-active" : ""}`}
           type="button"
           aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={menuOpen}
@@ -50,27 +50,38 @@ function Navbar() {
           <span />
           <span />
         </button>
-      </div>
 
-      <nav
-        id="main-navigation"
-        className={`main-navigation ${menuOpen ? "menu-open" : ""}`}
-        aria-label="Main navigation"
-      >
-        {navLinks.map((link) => (
+        <nav
+          id="main-navigation"
+          className={`main-navigation ${menuOpen ? "menu-open" : ""}`}
+          aria-label="Main navigation"
+        >
+          {navLinks.map((link) => (
+            <NavLink
+              key={link.to}
+              to={link.to}
+              end={link.to === "/"}
+              className={({ isActive }) =>
+                `nav-link ${isActive ? "active" : ""}`
+              }
+              onClick={closeMenu}
+            >
+              {link.label}
+            </NavLink>
+          ))}
+
           <NavLink
-            key={link.to}
-            to={link.to}
-            end={link.to === "/"}
+            to="/become-a-member"
             className={({ isActive }) =>
-              `nav-link ${isActive ? "active" : ""}`
+              `membership-link ${isActive ? "active" : ""}`
             }
             onClick={closeMenu}
           >
-            {link.label}
+            Become a Member
           </NavLink>
-        ))}
-      </nav>
+        </nav>
+
+      </div>
     </header>
   );
 }

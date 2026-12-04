@@ -1,3 +1,4 @@
+
 .site-footer {
   background: #3D3D3D;
   color: #ffffff;
@@ -5,83 +6,91 @@
 }
 
 .footer-content {
+  width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 48px 24px;
+  padding: 55px 24px;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 48px;
+  grid-template-columns: 1.3fr 0.8fr 1fr;
+  gap: 55px;
 }
 
+/* Church identity */
+
 .footer-brand h2 {
-  margin: 0 0 12px;
-  font-size: 1.6rem;
+  margin: 0 0 14px;
+  font-size: 1.5rem;
   overflow-wrap: anywhere;
 }
 
 .footer-tagline {
   margin: 0 0 14px;
-  color: #ffffff;
+  color: #ffb5a5;
+  font-weight: 600;
   line-height: 1.7;
 }
 
-.footer-established {
+.footer-description {
+  max-width: 350px;
   margin: 0;
-  color: #ffb5a5;
-  font-weight: 600;
+  color: #e0dcef;
+  line-height: 1.8;
 }
 
-.footer-social h3 {
-  margin: 0 0 18px;
+/* Navigation */
+
+.footer-navigation h3,
+.footer-contact h3 {
+  margin: 0 0 20px;
   font-size: 1.1rem;
 }
 
-.social-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+.footer-navigation ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-.social-links a {
-  display: inline-block;
-  padding: 9px 13px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 6px;
-  color: #ffffff;
-  text-decoration: none;
-  transition:
-    background 0.2s ease,
-    color 0.2s ease,
-    border-color 0.2s ease;
+.footer-navigation li {
+  margin-bottom: 13px;
 }
 
-.social-links a:hover {
-  background: #ff6a48;
-  border-color: #ff6a48;
-  color: #ffffff;
-}
-
-.footer-whatsapp {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 11px 16px;
-  border-radius: 6px;
-  background: #ff6a48;
-  color: #ffffff;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background 0.2s ease;
-}
-
-.footer-whatsapp:hover {
-  background: #e95132;
-}
-
-.footer-contact-note {
-  margin-top: 20px;
+.footer-navigation a,
+.footer-contact a {
   color: #e0dcef;
-  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
+
+.footer-navigation a:hover,
+.footer-contact a:hover {
+  color: #ff6a48;
+}
+
+/* Contact information */
+
+.footer-contact-item {
+  margin-bottom: 18px;
+}
+
+.footer-contact-item h4 {
+  margin: 0 0 7px;
+  color: #ffb5a5;
+  font-size: 0.95rem;
+}
+
+.footer-contact-item p {
+  margin: 0;
+  color: #e0dcef;
+  line-height: 1.7;
+}
+
+.footer-contact-item a {
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+/* Copyright */
 
 .footer-bottom {
   padding: 18px 20px;
@@ -96,23 +105,31 @@
   line-height: 1.6;
 }
 
-@media (max-width: 650px) {
+/* Responsive layout */
+
+@media (max-width: 850px) {
+  .footer-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
   .footer-content {
     grid-template-columns: 1fr;
     gap: 32px;
-    padding: 36px 20px;
+    padding: 40px 20px;
+  }
+
+  .footer-brand {
+    grid-column: auto;
   }
 
   .footer-brand h2 {
     font-size: 1.4rem;
-  }
-
-  .social-links {
-    gap: 10px;
-  }
-
-  .social-links a {
-    padding: 9px 11px;
-    font-size: 0.9rem;
   }
 }

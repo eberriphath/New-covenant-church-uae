@@ -1,79 +1,75 @@
+
+import { Link } from "react-router-dom";
 import "./Footer.css";
 
-const socialLinks = [
-  {
-    name: "Facebook",
-    href: "https://www.facebook.com/",
-  },
-  {
-    name: "Instagram",
-    href: "https://www.instagram.com/",
-  },
-  {
-    name: "YouTube",
-    href: "https://www.youtube.com/",
-  },
-  {
-    name: "TikTok",
-    href: "https://www.tiktok.com/",
-  },
-];
-
-const whatsappNumber = ""; // Add the church number with country code, digits only.
-
 function Footer() {
-  const whatsappLink = whatsappNumber
-    ? `https://wa.me/${whatsappNumber}`
-    : null;
-
   return (
     <footer className="site-footer">
       <div className="footer-content">
+
+        {/* Church identity */}
         <div className="footer-brand">
-          <h2>Church Name</h2>
+          <h2>New Covenant Church UAE</h2>
+
           <p className="footer-tagline">
             Making Disciples of All Nations
           </p>
-          <p className="footer-established">Established in 2015</p>
+
+          <p className="footer-description">
+            A place to grow in faith, build meaningful relationships,
+            and serve God together.
+          </p>
         </div>
 
-        <div className="footer-social">
-          <h3>Connect With Us</h3>
+        {/* Quick links */}
+        <div className="footer-navigation">
+          <h3>Quick Links</h3>
 
-          <div className="social-links">
-            {socialLinks.map((social) => (
-              <a
-                key={social.name}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Visit our ${social.name} page`}
-              >
-                {social.name}
-              </a>
-            ))}
+          <ul>
+            <li><Link to="/">Home</Link></li>
+            <li><Link to="/about">About Us</Link></li>
+            <li><Link to="/ministries">Our Ministries</Link></li>
+            <li><Link to="/gallery">Gallery</Link></li>
+            <li><Link to="/contacts">Contact Us</Link></li>
+            <li><Link to="/become-a-member">Become a Member</Link></li>
+          </ul>
+        </div>
+
+        {/* Contact details */}
+        <div className="footer-contact">
+          <h3>Get in Touch</h3>
+
+          <div className="footer-contact-item">
+            <h4>Visit Us</h4>
+            <p>KFC Hall, Al Rigga Road, Dubai, UAE</p>
           </div>
 
-          {whatsappLink ? (
+          <div className="footer-contact-item">
+            <h4>WhatsApp</h4>
             <a
-              className="footer-whatsapp"
-              href={whatsappLink}
+              href="https://wa.me/971522258530"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Chat with us on WhatsApp
+              +971 52 225 8530
             </a>
-          ) : (
-            <p className="footer-contact-note">
-              WhatsApp contact details coming soon.
-            </p>
-          )}
+          </div>
+
+          <div className="footer-contact-item">
+            <h4>Email</h4>
+            <a href="mailto:Nccuaedubai@gmail.com">
+              Nccuaedubai@gmail.com
+            </a>
+          </div>
         </div>
+
       </div>
 
+      {/* Copyright */}
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} Church Name. All rights reserved.
+          © {new Date().getFullYear()} New Covenant Church UAE.
+          All rights reserved.
         </p>
       </div>
     </footer>

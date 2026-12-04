@@ -1,0 +1,589 @@
+
+/* =========================================
+   MINISTRIES PAGE
+========================================= */
+
+.ministries-page {
+  width: 100%;
+  color: var(--color-text);
+  overflow: hidden;
+}
+
+.ministries-page .eyebrow {
+  color: var(--color-accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  line-height: 1.6;
+  margin: 0 0 13px;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.ministries-hero {
+  position: relative;
+  min-height: 370px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 85px 24px;
+  color: var(--color-white);
+  background: var(--color-primary);
+  text-align: center;
+  overflow: hidden;
+}
+
+.ministries-hero::before,
+.ministries-hero::after {
+  position: absolute;
+  content: "";
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ministries-hero::before {
+  width: 420px;
+  height: 420px;
+  top: -230px;
+  left: -100px;
+}
+
+.ministries-hero::after {
+  width: 500px;
+  height: 500px;
+  right: -220px;
+  bottom: -320px;
+}
+
+.ministries-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 740px;
+}
+
+.ministries-hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 6vw, 66px);
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+
+.ministries-hero p:not(.eyebrow) {
+  max-width: 620px;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 auto;
+}
+
+.ministries-hero-line {
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 25px auto 0;
+  background: var(--color-accent);
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.ministries-intro,
+.ministry-section,
+.people-stories-section,
+.testimonies-section {
+  width: min(100% - 48px, var(--container-width));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ministries-intro {
+  max-width: 790px;
+  padding: 85px 24px 55px;
+  text-align: center;
+}
+
+.ministries-intro h2,
+.section-heading h2,
+.ministries-invitation h2 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 18px;
+}
+
+.ministries-intro > p:last-child,
+.section-heading > p:last-child {
+  color: var(--color-muted);
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+/* =========================================
+   MINISTRY CARDS
+========================================= */
+
+.ministry-section {
+  padding: 35px 0 90px;
+}
+
+.ministry-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ministry-card {
+  min-width: 0;
+  padding: 30px 24px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ministry-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(14, 0, 94, 0.11);
+}
+
+.ministry-card-line {
+  display: block;
+  width: 38px;
+  height: 3px;
+  background: var(--color-accent);
+  margin-bottom: 23px;
+}
+
+.ministry-card h3 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 0 0 13px;
+}
+
+.ministry-card p {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* =========================================
+   LEADERSHIP SECTION
+========================================= */
+
+.people-stories-section {
+  padding: 85px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.leaders-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.leader-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 20px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+  transition: transform 0.25s ease;
+}
+
+.leader-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Leader photos are intentionally compact */
+.leader-photo {
+  width: 105px;
+  height: 125px;
+  flex: 0 0 125px;
+  margin: 0 auto 20px;
+  overflow: hidden;
+  border-radius: 7px;
+  background: var(--color-surface);
+}
+
+.leader-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.leader-info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.leader-info h3 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 10px;
+}
+
+.leader-role {
+  color: var(--color-accent);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.6;
+  margin: 0 0 13px;
+}
+
+.leader-description {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+
+.leader-info a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: auto;
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.leader-info a:hover {
+  color: var(--color-accent);
+}
+
+/* =========================================
+   TESTIMONIES
+========================================= */
+
+.testimonies-section {
+  padding: 85px 0 95px;
+  border-top: 1px solid var(--color-border);
+}
+
+.testimonies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.testimony-card {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  padding: 30px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  scroll-margin-top: 100px;
+}
+
+.testimony-person {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Testimony photos are smaller than leader photos */
+.testimony-photo {
+  display: block;
+  width: 90px;
+  height: 110px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 7px;
+  background: var(--color-white);
+  margin: 0 0 15px;
+}
+
+.testimony-label {
+  color: var(--color-accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  line-height: 1.5;
+  margin: 0 0 9px;
+}
+
+.testimony-person h3 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.testimony-role {
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.testimony-content {
+  min-width: 0;
+}
+
+.testimony-content > h4 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 22px;
+}
+
+.testimony-section {
+  margin-bottom: 22px;
+}
+
+.testimony-section h5 {
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0 0 9px;
+}
+
+.testimony-section p {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 12px;
+}
+
+.testimony-signature {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 600;
+  margin: 25px 0 0;
+}
+
+/* =========================================
+   INVITATION
+========================================= */
+
+.ministries-invitation {
+  padding: 80px 24px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.ministries-invitation .eyebrow {
+  color: var(--color-accent);
+}
+
+.ministries-invitation h2 {
+  max-width: 700px;
+  color: var(--color-white);
+  margin: 0 auto 18px;
+}
+
+.ministries-invitation p:not(.eyebrow) {
+  max-width: 650px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 auto 26px;
+}
+
+.ministries-invitation a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 27px;
+  color: var(--color-white);
+  background: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.ministries-invitation a:hover {
+  color: var(--color-primary);
+  background: var(--color-white);
+  border-color: var(--color-white);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+  .ministry-grid,
+  .leaders-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .testimony-card {
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 25px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .ministries-hero {
+    min-height: 320px;
+    padding: 70px 22px;
+  }
+
+  .ministries-intro {
+    padding: 65px 0 45px;
+  }
+
+  .ministry-section,
+  .people-stories-section,
+  .testimonies-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .ministry-grid {
+    gap: 15px;
+  }
+
+  .ministry-card {
+    padding: 25px 20px;
+  }
+
+  .leaders-grid {
+    gap: 16px;
+  }
+
+  .leader-card {
+    padding: 23px 17px;
+  }
+
+  .leader-photo {
+    width: 95px;
+    height: 115px;
+    flex-basis: 115px;
+  }
+
+  .testimony-card {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 22px;
+  }
+
+  .testimony-photo {
+    width: 85px;
+    height: 100px;
+  }
+
+  .testimony-content > h4 {
+    font-size: 22px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 430px) {
+  .ministries-intro,
+  .ministry-section,
+  .people-stories-section,
+  .testimonies-section {
+    width: calc(100% - 36px);
+  }
+
+  .ministry-grid,
+  .leaders-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .leader-card {
+    max-width: 340px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .leader-photo {
+    width: 90px;
+    height: 110px;
+    flex-basis: 110px;
+  }
+
+  .testimony-card {
+    padding: 18px;
+  }
+
+  .testimony-photo {
+    width: 80px;
+    height: 95px;
+  }
+
+  .testimony-content > h4 {
+    font-size: 20px;
+  }
+
+  .testimony-section p {
+    font-size: 13px;
+  }
+
+  .ministries-invitation {
+    padding: 65px 20px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ministry-card,
+  .leader-card,
+  .leader-info a,
+  .ministries-invitation a {
+    transition: none;
+  }
+
+  .ministry-card:hover,
+  .leader-card:hover {
+    transform: none;
+  }
+}
