@@ -251,6 +251,8 @@
   .church-logo {
     width: 44px;
     height: 44px;
+    object-fit: contain;
+    flex-shrink: 0;
   }
 
   .church-brand-text h1 {

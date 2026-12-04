@@ -21,15 +21,11 @@ function Navbar() {
   return (
     <header className="site-header">
       <div className="navbar-container">
-
         <Link to="/" className="church-brand" onClick={closeMenu}>
           <img
             className="church-logo"
-            src="/images/logo.png"
+            src="/images/logo/logo.png"
             alt="New Covenant Church UAE logo"
-            onError={(event) => {
-              event.currentTarget.style.display = "none";
-            }}
           />
 
           <div className="church-brand-text">
@@ -80,7 +76,6 @@ function Navbar() {
             Become a Member
           </NavLink>
         </nav>
-
       </div>
     </header>
   );

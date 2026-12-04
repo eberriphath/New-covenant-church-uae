@@ -175,8 +175,8 @@ function About() {
 
             <article className="about-leader-card">
               <img
-                src="/images/leaders/placeholder.svg"
-                alt="Portrait placeholder for Rev. Ezekiel Adebola Abioye"
+                src="/images/leaders/Ezekiel-couple.jpeg"
+                alt="Rev. Ezekiel Adebola Abioye"
               />
               <div className="about-leader-details">
                 <h3>Rev. Ezekiel Adebola Abioye</h3>
@@ -186,8 +186,8 @@ function About() {
 
             <article className="about-leader-card">
               <img
-                src="/images/leaders/placeholder.svg"
-                alt="Portrait placeholder for Rev. Olufami Oyelade"
+                src="/images/leaders/oyelade.png"
+                alt="Rev. Olufami Oyelade"
               />
               <div className="about-leader-details">
                 <h3>Rev. Olufami Oyelade</h3>
@@ -197,8 +197,8 @@ function About() {
 
             <article className="about-leader-card">
               <img
-                src="/images/leaders/placeholder.svg"
-                alt="Portrait placeholder for Dr. Paul Jinadu"
+                src="/images/leaders/paul.jpeg"
+                alt="Dr. Paul Jinadu"
               />
               <div className="about-leader-details">
                 <h3>Dr. Paul Jinadu</h3>
@@ -208,8 +208,8 @@ function About() {
 
             <article className="about-leader-card">
               <img
-                src="/images/leaders/placeholder.svg"
-                alt="Portrait placeholder for Pastor Aggrey Agila"
+                src="/images/leaders/aggrey-couple.jpeg"
+                alt="Pastor Aggrey Agila"
               />
               <div className="about-leader-details">
                 <h3>Pastor Aggrey Agila</h3>
@@ -221,26 +221,45 @@ function About() {
         </div>
       </section>
 
-      {/* MISSION AND VISION */}
+      {/* OUR MISSION AND MANDATE */}
       <section className="about-mission">
-        <div className="about-container about-two-columns">
+        <div className="about-container">
 
           <article className="about-info-card">
-            <span className="about-card-number">01</span>
-            <h2>Our Mission</h2>
-            <p>
-              Our official mission statement will be added here
-              once confirmed by the church leadership.
-            </p>
-          </article>
+            <span className="about-card-number">OUR PURPOSE</span>
 
-          <article className="about-info-card">
-            <span className="about-card-number">02</span>
-            <h2>Our Vision</h2>
+            <h2>Our Mission &amp; Mandate</h2>
+
             <p>
-              Our official vision statement will be added here
-              once confirmed by the church leadership.
+              The primary purpose of New Covenant Church Logistics
+              is to facilitate and empower every activity of each
+              location of the New Covenant Churches worldwide in
+              order to fulfil Jesus' command.
             </p>
+
+            <p>
+              The mandate of this Logistics office is to help all
+              New Covenant Churches worldwide and the entire Body
+              of Christ fulfil this clear command of our Master
+              and Saviour, the Lord Jesus Christ.
+            </p>
+
+            <div className="about-mission-scripture">
+              <h3>The Great Commission</h3>
+
+              <p>
+                "And Jesus came and spoke to them, saying, 'All
+                authority has been given to Me in heaven and on
+                earth. Go therefore and make disciples of all
+                the nations, baptizing them in the name of the
+                Father and of the Son and of the Holy Spirit,
+                teaching them to observe all things that I have
+                commanded you; and lo, I am with you always,
+                even to the end of the age.' Amen."
+              </p>
+
+              <span>Matthew 28:18–20 (NKJV)</span>
+            </div>
           </article>
 
         </div>

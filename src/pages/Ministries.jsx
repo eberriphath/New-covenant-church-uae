@@ -2,8 +2,6 @@
 import { Link } from "react-router-dom";
 import "./Ministries.css";
 
-const placeholderPhoto = "/images/testimonies/placeholder.svg";
-
 const ministries = [
   {
     title: "Worship",
@@ -31,6 +29,7 @@ const leaders = [
   {
     id: "loyce",
     name: "Pastor Loyce M. Wanjiru",
+    image: "/images/leaders/loyce-wanjiru.jpeg",
     role: "Pastoral Department · Church Treasurer",
     description:
       "Serving in the Pastoral Department and helping oversee the church's day-to-day financial responsibilities.",
@@ -38,6 +37,7 @@ const leaders = [
   {
     id: "mercy",
     name: "Sister Mercy Ayuma Nyalisi",
+    image: "/images/leaders/mercy-ayuma.jpeg",
     role: "Pastoral Department · Programmes Coordinator · Bible Study Leader",
     description:
       "Serving through programme coordination and Bible study, encouraging spiritual growth and service.",
@@ -45,6 +45,7 @@ const leaders = [
   {
     id: "elizabeth",
     name: "Elizabeth Awour",
+    image: "/images/leaders/elizabeth-awuor.jpeg",
     role: "Covenant Women President",
     description:
       "Leading Covenant Women through weekly fellowship, Bible teaching and encouragement to serve.",
@@ -52,6 +53,7 @@ const leaders = [
   {
     id: "abigail",
     name: "Pastor Mrs Abigail Mugabi",
+    image: "/images/leaders/abigail-mugabi.jpeg",
     role: "Praise & Worship Leader",
     description:
       "Leading the praise and worship team through prayer, unity and worship.",
@@ -62,6 +64,7 @@ const testimonies = [
   {
     id: "loyce",
     name: "Pastor Loyce M. Wanjiru",
+    image: "/images/leaders/loyce-wanjiru.jpeg",
     role: "Pastoral Department · Church Treasurer",
     heading: "Growing to know God personally",
     sections: [
@@ -88,6 +91,7 @@ const testimonies = [
   {
     id: "mercy",
     name: "Sister Mercy Ayuma Nyalisi",
+    image: "/images/leaders/mercy-ayuma.jpeg",
     role: "Programmes Coordinator · Bible Study Leader",
     heading: "A testimony of grace",
     sections: [
@@ -118,6 +122,7 @@ const testimonies = [
   {
     id: "elizabeth",
     name: "Elizabeth Awour",
+    image: "/images/leaders/elizabeth-awuor.jpeg",
     role: "Covenant Women President",
     heading: "From a free lunch to a life of service",
     sections: [
@@ -159,6 +164,7 @@ const testimonies = [
   {
     id: "abigail",
     name: "Pastor Mrs Abigail Mugabi",
+    image: "/images/leaders/abigail-mugabi.jpeg",
     role: "Praise & Worship Leader",
     heading: "A journey of worship and faithfulness",
     sections: [
@@ -172,6 +178,22 @@ const testimonies = [
       },
     ],
     signature: "Pastor Mrs Abigail Mugabi",
+  },
+  {
+    id: "brenda",
+    name: "Brenda Lugose",
+    image: "/images/leaders/brenda-lugose.jpeg",
+    role: "Baptism Teacher · Usher",
+    heading: "My Testimony",
+    sections: [
+      {
+        title: "My Journey",
+        paragraphs: [
+          "Praise God I'm Brenda Lugose. I joined NCC family back in 2016 January, and all i can say is Thank you Lord for this far. Joined as a girl full of fear and anxiety but God had plans for me to make me a better person. By God's grace working under Rev Agilla as Baptism teacher and as  Usher i look back and  i see the Lord's doing.",
+        ],
+      },
+    ],
+    signature: "Brenda Lugose",
   },
 ];
 
@@ -237,7 +259,7 @@ function Ministries() {
             <article className="leader-card" key={leader.id}>
               <div className="leader-photo">
                 <img
-                  src={placeholderPhoto}
+                  src={leader.image}
                   alt={`Photo of ${leader.name}`}
                   loading="lazy"
                 />
@@ -278,7 +300,7 @@ function Ministries() {
               <div className="testimony-person">
                 <img
                   className="testimony-photo"
-                  src={placeholderPhoto}
+                  src={testimony.image}
                   alt={`Photo of ${testimony.name}`}
                   loading="lazy"
                 />

@@ -218,14 +218,15 @@
   transform: translateY(-4px);
 }
 
-/* Leader photos are intentionally compact */
+/* Leader photos */
+
 .leader-photo {
-  width: 105px;
-  height: 125px;
-  flex: 0 0 125px;
-  margin: 0 auto 20px;
+  width: 145px;
+  height: 170px;
+  flex: 0 0 170px;
+  margin: 0 auto 22px;
   overflow: hidden;
-  border-radius: 7px;
+  border-radius: 9px;
   background: var(--color-surface);
 }
 
@@ -316,17 +317,18 @@
   min-width: 0;
 }
 
-/* Testimony photos are smaller than leader photos */
+/* Larger testimony photos */
+
 .testimony-photo {
   display: block;
-  width: 90px;
-  height: 110px;
+  width: 140px;
+  height: 165px;
   max-width: 100%;
   object-fit: cover;
   object-position: center;
-  border-radius: 7px;
+  border-radius: 9px;
   background: var(--color-white);
-  margin: 0 0 15px;
+  margin: 0 0 18px;
 }
 
 .testimony-label {
@@ -455,7 +457,7 @@
   }
 
   .testimony-card {
-    grid-template-columns: 150px minmax(0, 1fr);
+    grid-template-columns: 175px minmax(0, 1fr);
     gap: 25px;
   }
 }
@@ -498,9 +500,9 @@
   }
 
   .leader-photo {
-    width: 95px;
-    height: 115px;
-    flex-basis: 115px;
+    width: 125px;
+    height: 150px;
+    flex-basis: 150px;
   }
 
   .testimony-card {
@@ -510,8 +512,8 @@
   }
 
   .testimony-photo {
-    width: 85px;
-    height: 100px;
+    width: 125px;
+    height: 150px;
   }
 
   .testimony-content > h4 {
@@ -543,9 +545,9 @@
   }
 
   .leader-photo {
-    width: 90px;
-    height: 110px;
-    flex-basis: 110px;
+    width: 115px;
+    height: 140px;
+    flex-basis: 140px;
   }
 
   .testimony-card {
@@ -553,8 +555,8 @@
   }
 
   .testimony-photo {
-    width: 80px;
-    height: 95px;
+    width: 110px;
+    height: 130px;
   }
 
   .testimony-content > h4 {
